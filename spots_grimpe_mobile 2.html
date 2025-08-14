@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_4a4795bd3f5e1f2f705a7b243e84f91c {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_4a4795bd3f5e1f2f705a7b243e84f91c" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_4a4795bd3f5e1f2f705a7b243e84f91c = L.map(
+                "map_4a4795bd3f5e1f2f705a7b243e84f91c",
+                {
+                    center: [49.15639, 4.11278],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 10,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+
+            
+
+        
+    
+            var tile_layer_15bc29dd9a1ef2e63744cea05393a20e = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var marker_7306c7b21ffb85b6869e35ed6628618d = L.marker(
+                [49.1385, 4.1195],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_e67817c64498bc5855701fc09abda51f = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_7306c7b21ffb85b6869e35ed6628618d.setIcon(icon_e67817c64498bc5855701fc09abda51f);
+        
+    
+        var popup_dfc3036c88331c76883bf28d9d01d70c = L.popup({"maxWidth": 300});
+
+        
+            var html_25da43a76b92d8751837a8b47ce47e13 = $(`<div id="html_25da43a76b92d8751837a8b47ce47e13" style="width: 100.0%; height: 100.0%;">     <b>Mont Sinaï (Verzy)</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.1385,4.1195" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.1385,4.1195&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="#" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.1385, 4.1195</small>     </div>`)[0];
+            popup_dfc3036c88331c76883bf28d9d01d70c.setContent(html_25da43a76b92d8751837a8b47ce47e13);
+        
+
+        marker_7306c7b21ffb85b6869e35ed6628618d.bindPopup(popup_dfc3036c88331c76883bf28d9d01d70c)
+        ;
+
+        
+    
+    
+            var marker_03aff3759e097d34ce7a706594fa73f2 = L.marker(
+                [49.0849, 4.0277],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_18fd02c65dcc80311734601053bc62a4 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_03aff3759e097d34ce7a706594fa73f2.setIcon(icon_18fd02c65dcc80311734601053bc62a4);
+        
+    
+        var popup_41c574ab647fc6b77aa456abc6c7037e = L.popup({"maxWidth": 300});
+
+        
+            var html_37787b215bf097844c9fea5e43247da5 = $(`<div id="html_37787b215bf097844c9fea5e43247da5" style="width: 100.0%; height: 100.0%;">     <b>Mont Aigu (Mutigny)</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.0849,4.0277" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.0849,4.0277&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="#" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.0849, 4.0277</small>     </div>`)[0];
+            popup_41c574ab647fc6b77aa456abc6c7037e.setContent(html_37787b215bf097844c9fea5e43247da5);
+        
+
+        marker_03aff3759e097d34ce7a706594fa73f2.bindPopup(popup_41c574ab647fc6b77aa456abc6c7037e)
+        ;
+
+        
+    
+    
+            var marker_905cb6d8671ffa8ac0a7ed38c8238e48 = L.marker(
+                [49.3256, 3.9624],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_99e196283ba25dec379e36df884f917e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_905cb6d8671ffa8ac0a7ed38c8238e48.setIcon(icon_99e196283ba25dec379e36df884f917e);
+        
+    
+        var popup_5713ba0a8b22967595eb25d1e280ab3c = L.popup({"maxWidth": 300});
+
+        
+            var html_a0d877dadfe7e3ee470dfe267dc87571 = $(`<div id="html_a0d877dadfe7e3ee470dfe267dc87571" style="width: 100.0%; height: 100.0%;">     <b>Butte de Saint-Thierry</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.3256,3.9624" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.3256,3.9624&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="#" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.3256, 3.9624</small>     </div>`)[0];
+            popup_5713ba0a8b22967595eb25d1e280ab3c.setContent(html_a0d877dadfe7e3ee470dfe267dc87571);
+        
+
+        marker_905cb6d8671ffa8ac0a7ed38c8238e48.bindPopup(popup_5713ba0a8b22967595eb25d1e280ab3c)
+        ;
+
+        
+    
+    
+            var marker_e9ee347ca7c3481a3a33afb0078ec02b = L.marker(
+                [49.0774, 3.9963],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_e3b65e86c366b676c51b0773102ce461 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_e9ee347ca7c3481a3a33afb0078ec02b.setIcon(icon_e3b65e86c366b676c51b0773102ce461);
+        
+    
+        var popup_19826a43664e2d381fe6515ee7af1f03 = L.popup({"maxWidth": 300});
+
+        
+            var html_e66e8005be19431b19036ec0ab977b94 = $(`<div id="html_e66e8005be19431b19036ec0ab977b94" style="width: 100.0%; height: 100.0%;">     <b>Coteau de Champillon</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.0774,3.9963" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.0774,3.9963&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="#" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.0774, 3.9963</small>     </div>`)[0];
+            popup_19826a43664e2d381fe6515ee7af1f03.setContent(html_e66e8005be19431b19036ec0ab977b94);
+        
+
+        marker_e9ee347ca7c3481a3a33afb0078ec02b.bindPopup(popup_19826a43664e2d381fe6515ee7af1f03)
+        ;
+
+        
+    
+    
+            var marker_81d945c39ab9725c6d521eea5d0ea1b1 = L.marker(
+                [49.1593, 3.9021],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_da03355b99f494216ea8bef161dd10b9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_81d945c39ab9725c6d521eea5d0ea1b1.setIcon(icon_da03355b99f494216ea8bef161dd10b9);
+        
+    
+        var popup_70f72756156dfd400a8272ccb6225d2d = L.popup({"maxWidth": 300});
+
+        
+            var html_ea448c84af5d1ffec94cbee8ed5269c7 = $(`<div id="html_ea448c84af5d1ffec94cbee8ed5269c7" style="width: 100.0%; height: 100.0%;">     <b>Falaises de Pourcy</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.1593,3.9021" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.1593,3.9021&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="#" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.1593, 3.9021</small>     </div>`)[0];
+            popup_70f72756156dfd400a8272ccb6225d2d.setContent(html_ea448c84af5d1ffec94cbee8ed5269c7);
+        
+
+        marker_81d945c39ab9725c6d521eea5d0ea1b1.bindPopup(popup_70f72756156dfd400a8272ccb6225d2d)
+        ;
+
+        
+    
+    
+            var marker_5ad8b1db3ba6d7eb7a046a02ffcde698 = L.marker(
+                [49.25674, 4.14622],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_3b3d22ce894016e00df59a02ee027b29 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_5ad8b1db3ba6d7eb7a046a02ffcde698.setIcon(icon_3b3d22ce894016e00df59a02ee027b29);
+        
+    
+        var popup_5ce7f1d7c75dc5c59f056496577ae33f = L.popup({"maxWidth": 300});
+
+        
+            var html_e5ed9a0ea584ed2ad56f613ac89527e2 = $(`<div id="html_e5ed9a0ea584ed2ad56f613ac89527e2" style="width: 100.0%; height: 100.0%;">     <b>Mont de Berru</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.25674,4.14622" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.25674,4.14622&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="https://www.visugpx.com/?i=mont-de-berru" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.25674, 4.14622</small>     </div>`)[0];
+            popup_5ce7f1d7c75dc5c59f056496577ae33f.setContent(html_e5ed9a0ea584ed2ad56f613ac89527e2);
+        
+
+        marker_5ad8b1db3ba6d7eb7a046a02ffcde698.bindPopup(popup_5ce7f1d7c75dc5c59f056496577ae33f)
+        ;
+
+        
+    
+    
+            var marker_9950ef753b80d7624b6e8bacea2f0e7d = L.marker(
+                [49.230221, 4.301437],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_9f5975725a52874371c8c1f031e87ca7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_9950ef753b80d7624b6e8bacea2f0e7d.setIcon(icon_9f5975725a52874371c8c1f031e87ca7);
+        
+    
+        var popup_3505c366f19b197488dd1ba4fa9c6875 = L.popup({"maxWidth": 300});
+
+        
+            var html_3b785529fe32416ff9d5e931fc87d936 = $(`<div id="html_3b785529fe32416ff9d5e931fc87d936" style="width: 100.0%; height: 100.0%;">     <b>Mont Haut</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.230221,4.301437" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.230221,4.301437&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="https://www.visorando.com/randonnee-mont-haut/" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.230221, 4.301437</small>     </div>`)[0];
+            popup_3505c366f19b197488dd1ba4fa9c6875.setContent(html_3b785529fe32416ff9d5e931fc87d936);
+        
+
+        marker_9950ef753b80d7624b6e8bacea2f0e7d.bindPopup(popup_3505c366f19b197488dd1ba4fa9c6875)
+        ;
+
+        
+    
+    
+            var marker_7fb19eefc5c3b671034feac2a8e6437b = L.marker(
+                [49.2242, 4.2736],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_2b4a61082a7a4a4667571f69361f97ae = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_7fb19eefc5c3b671034feac2a8e6437b.setIcon(icon_2b4a61082a7a4a4667571f69361f97ae);
+        
+    
+        var popup_ee6372b7708e642eb2e81fff2f6a5319 = L.popup({"maxWidth": 300});
+
+        
+            var html_55a2746aa0a4d39f80772b66effc7ede = $(`<div id="html_55a2746aa0a4d39f80772b66effc7ede" style="width: 100.0%; height: 100.0%;">     <b>Mont Cornillet</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=49.2242,4.2736" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=49.2242,4.2736&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="https://www.visugpx.com/?i=mont-cornillet" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 49.2242, 4.2736</small>     </div>`)[0];
+            popup_ee6372b7708e642eb2e81fff2f6a5319.setContent(html_55a2746aa0a4d39f80772b66effc7ede);
+        
+
+        marker_7fb19eefc5c3b671034feac2a8e6437b.bindPopup(popup_ee6372b7708e642eb2e81fff2f6a5319)
+        ;
+
+        
+    
+    
+            var marker_b9ee1d7ab3941422fb2a955e385b3274 = L.marker(
+                [48.9846, 4.0037],
+                {}
+            ).addTo(map_4a4795bd3f5e1f2f705a7b243e84f91c);
+        
+    
+            var icon_a7bcd882395cc80faef618cbc89bd145 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "blue", "prefix": "fa"}
+            );
+            marker_b9ee1d7ab3941422fb2a955e385b3274.setIcon(icon_a7bcd882395cc80faef618cbc89bd145);
+        
+    
+        var popup_9641e585ae1e960d6938de5ad451ab1a = L.popup({"maxWidth": 300});
+
+        
+            var html_775ea5ecc9dc253afd922e026201fba5 = $(`<div id="html_775ea5ecc9dc253afd922e026201fba5" style="width: 100.0%; height: 100.0%;">     <b>Circuit des Sept Vents (Mont Blanc - Oger)</b><br>     <a href="https://www.google.com/maps/search/?api=1&query=48.9846,4.0037" target="_blank">📍 Google Maps</a> |     <a href="https://waze.com/ul?ll=48.9846,4.0037&navigate=yes" target="_blank">🚗 Waze</a><br>     <a href="https://www.sentiers-en-france.eu/sentiers-marne-51/epernay/sentier-circuit-des-sept-vents-au-mont-blanc-oger" target="_blank">📄 Trace GPX / Infos</a><br>     <small>Coordonnées : 48.9846, 4.0037</small>     </div>`)[0];
+            popup_9641e585ae1e960d6938de5ad451ab1a.setContent(html_775ea5ecc9dc253afd922e026201fba5);
+        
+
+        marker_b9ee1d7ab3941422fb2a955e385b3274.bindPopup(popup_9641e585ae1e960d6938de5ad451ab1a)
+        ;
+
+        
+    
+</script>
+</html>
